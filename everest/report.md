@@ -134,3 +134,11 @@ contract PauseMigrationAmnesiaTest is Test {
 
 ## Recommendation
 Either seed `pauseTimestamp` during `initialize()` from the legacy SuperchainConfig pause state (preserving continuity), or enforce a bundle-level invariant in the deployment/upgrade scripts that a `pause()` (guardian or responder) MUST be included in the same multisig batch when migrating with an active legacy pause, surfacing the discontinuity loudly.
+
+## Supporting Links
+- Full PoC source (compiled & passing on base/contracts @ main): https://github.com/isagimevis/Bounty-Hunters/blob/main/everest/PauseMigrationAmnesiaClean.t.sol
+- This report (markdown backup): https://github.com/isagimevis/Bounty-Hunters/blob/main/everest/report.md
+
+## Reporter Details
+- Researcher: isagimevis (Immunefi account, KYC-verified)
+- Payout address (Base/EVM): 0x5da89338018b054b7b46f8de4c5ac151a4193a47
